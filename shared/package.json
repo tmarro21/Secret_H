@@ -1,0 +1,6 @@
+{
+  "name": "@secret-hitler/shared",
+  "version": "1.0.0",
+  "main": "src/types/game.ts",
+  "types": "src/types/game.ts"
+}
